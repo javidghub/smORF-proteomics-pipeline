@@ -1,4 +1,4 @@
-# smorf-proteomics-pipeline
+# smORF-proteomics-pipeline
 This repository contains a reproducible computational pipeline for the analysis of mass spectrometry (LC-MS/MS) data with a focus on identifying and characterizing small open reading frames (smORFs/tORFs). The workflow integrates R- and Python-based scripts for peptide-spectrum match (PSM) filtering, protein inference, and downstream statistical and functional analyses.
 The pipeline incorporates outputs from search engines (Comet) and downstream tools such as PeptideProphet (Keller et al., 2002; Ma et al., 2012) and the Qvalue method (e.g., Käll et al., 2008) to identify high-confidence peptides and proteins. It further supports classification of proteins (e.g., tORFs vs AHPs), intersection analyses across datasets and conditions, and integration with genomic features such as conservation scores (phyloP/phastCons) and motif annotations.
 This repository is designed to demonstrate reproducible proteogenomic analysis workflows and can serve as a reference framework for researchers working on small protein discovery and mass spectrometry-based proteomics.
